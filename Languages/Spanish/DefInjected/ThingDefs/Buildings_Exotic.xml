@@ -1,17 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <ShipChunk_green.label>trozo de nave verde</ShipChunk_green.label>
-  <ShipChunk_green.description>Un trozo de nave espacial. Puede ser deconstruido para producir acero y componentes útiles.</ShipChunk_green.description>
-  <ShipChunk_greenI.label>trozo de nave verde</ShipChunk_greenI.label>
-  <ShipChunk_greenI.description>Un trozo de nave espacial. Puede ser deconstruido para producir acero y componentes útiles.</ShipChunk_greenI.description>
-  <ShipChunk_yellow.label>trozo de nave amarillo</ShipChunk_yellow.label>
-  <ShipChunk_yellow.description>Un trozo de nave espacial. Puede ser deconstruido para producir acero, oro y componentes útiles.</ShipChunk_yellow.description>
-  <ShipChunk_blue.label>trozo de nave azul</ShipChunk_blue.label>
-  <ShipChunk_blue.description>Un trozo de nave espacial. Puede ser deconstruido para producir acero, plastiacero y componentes útiles.</ShipChunk_blue.description>
-  <ShipChunk_gray.label>trozo de nave gris</ShipChunk_gray.label>
-  <ShipChunk_gray.description>Un trozo de nave espacial. Puede ser deconstruido para producir plata y componentes útiles.</ShipChunk_gray.description>
-  <ShipChunk_grayI.label>trozo de nave gris</ShipChunk_grayI.label>
-  <ShipChunk_grayI.description>Un trozo de nave espacial. Puede ser deconstruido para producir plata y componentes útiles.</ShipChunk_grayI.description>
-  <ShipChunk_purple.label>trozo de nave púrpura</ShipChunk_purple.label>
-  <ShipChunk_purple.description>Un trozo de nave espacial. Puede ser deconstruido para producir varios materiales útiles.</ShipChunk_purple.description>
 </LanguageData>
