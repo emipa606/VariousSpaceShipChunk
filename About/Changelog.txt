@@ -1,5 +1,8 @@
 # Changelog for VariousSpaceShipChunk
 
+1.7.2 - French translation fix, thanks VincentRoth
+
+
 1.7.1 - Translation update
 Used DeepL to update translations for SpanishLatin
 
